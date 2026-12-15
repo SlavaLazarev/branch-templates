@@ -26,7 +26,11 @@ Requires an installed IDE with Git and a bundled JDK containing javac.
 python3 build.py /Applications/WebStorm.app/Contents
 ```
 
-Install `dist/branch-templates-0.1.1.zip` via **Settings → Plugins → Install Plugin from Disk…**, then restart the IDE. Build runs locally without downloading an SDK.
+Install `dist/branch-templates-0.1.2.zip` via **Settings → Plugins → Install Plugin from Disk…**, then restart the IDE. Build runs locally without downloading an SDK.
+
+## Verification
+
+Run `python3 test.py` to build and execute rule matching and listener lifecycle checks. Version 0.1.2 was checked with JetBrains Plugin Verifier 1.411 against WebStorm WS-263.8311.213: **Compatible**, with no internal API usage reported. See [verification details](verification/0.1.2.md). Initialization uses public `ProjectActivity` and `postStartupActivity`; pending callbacks stop after disposal.
 
 ## Marketplace assets
 
@@ -43,7 +47,7 @@ Description, getting started, change notes and privacy statement are in `marketp
 ## Установка
 
 1. Settings → Plugins → ⚙ → Install Plugin from Disk…
-2. Выберите `dist/branch-templates-0.1.1.zip`.
+2. Выберите `dist/branch-templates-0.1.2.zip`.
 3. Перезапустите IDE.
 4. Settings → Tools → Branch Templates.
 

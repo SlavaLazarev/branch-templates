@@ -10,13 +10,14 @@ import javax.swing.*;
 
 /** Narrow adapter for the bundled Git dialog. No private field access or Git mutations. */
 public final class DialogIntegration implements Disposable {
+  private volatile boolean disposed;
   private final AWTEventListener listener = event -> {
-    if(event instanceof WindowEvent w && w.getID()==WindowEvent.WINDOW_OPENED)
+    if(!disposed && event instanceof WindowEvent w && w.getID()==WindowEvent.WINDOW_OPENED)
       SwingUtilities.invokeLater(() -> fill(w.getWindow()));
   };
   public DialogIntegration() { Toolkit.getDefaultToolkit().addAWTEventListener(listener, AWTEvent.WINDOW_EVENT_MASK); }
   private void fill(Window window) {
-    if(!window.isShowing() || !(window instanceof RootPaneContainer root)) return;
+    if(disposed || com.intellij.openapi.application.ApplicationManager.getApplication().isDisposed() || !window.isShowing() || !(window instanceof RootPaneContainer root)) return;
     DialogWrapper dialog=DialogWrapper.findInstance(root.getRootPane());
     if(dialog==null || !dialog.getClass().getName().equals("git4idea.branch.GitNewBranchDialog")) return;
     var settings=TemplateSettings.get().getState(); if(!settings.enabled) return;
@@ -48,5 +49,8 @@ public final class DialogIntegration implements Disposable {
     if(c instanceof Container parent) for(Component child:parent.getComponents()) { var found=findField(child); if(found!=null) return found; }
     return null;
   }
-  @Override public void dispose() { Toolkit.getDefaultToolkit().removeAWTEventListener(listener); }
+  @Override public void dispose() {
+    disposed = true;
+    Toolkit.getDefaultToolkit().removeAWTEventListener(listener);
+  }
 }

@@ -2,7 +2,7 @@
 
 Name: Branch Templates
 Plugin ID: dev.branchtemplates
-Version: 0.1.1
+Version: 0.1.2
 Vendor: Вячеслав Стручков (existing Marketplace vendor)
 License: MIT
 Source: https://github.com/SlavaLazarev/branch-templates
@@ -13,7 +13,7 @@ Suggested tags: Version Control, Productivity (choose available matching tags)
 Paid: No
 Advertisements: No
 
-Upload `dist/branch-templates-0.1.1.zip` as an update to Branch Templates (ID 37380).
+Upload `dist/branch-templates-0.1.2.zip` as an update to Branch Templates (ID 37380).
 
 Description: copy description.html (already embedded in plugin.xml).
 Getting Started: copy getting-started.html.
