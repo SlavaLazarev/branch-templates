@@ -1,5 +1,7 @@
 # Branch Templates
 
+[JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37380-branch-templates) — initial release submitted for review.
+
 Automatically prefill Git branch names from configurable source-branch rules in JetBrains IDEs.
 
 | Source branch | Name template |

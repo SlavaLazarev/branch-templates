@@ -26,3 +26,9 @@ Media, upload in this order:
 
 Icon is embedded as META-INF/pluginIcon.svg in the plugin JAR.
 Compatibility is restricted to 263.x. Marketplace verification and moderation are pending until upload; no claim of Marketplace approval.
+
+## Submission
+
+Uploaded 2026-12-15. Marketplace ID: 37380. Update ID: 1237157.
+Page: https://plugins.jetbrains.com/plugin/37380-branch-templates
+Status observed: Under review. Description, icon, all three screenshots, Getting Started, source code, documentation and issue tracker saved. Compatibility verification was queued automatically; no verdict yet.
