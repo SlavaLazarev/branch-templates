@@ -32,3 +32,5 @@ Compatibility is restricted to 263.x. Marketplace verification and moderation ar
 Uploaded 2026-12-15. Marketplace ID: 37380. Update ID: 1237157.
 Page: https://plugins.jetbrains.com/plugin/37380-branch-templates
 Status observed: Under review. Description, icon, all three screenshots, Getting Started, source code, documentation and issue tracker saved. Compatibility verification was queued automatically; no verdict yet.
+
+Version 0.1.1 uploaded 2026-12-15: default production source branch changed to lowercase prod. Marketplace confirmed Upload Successful. Description, Getting Started and all three replacement screenshots saved. Under review.
