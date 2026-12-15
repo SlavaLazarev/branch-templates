@@ -18,5 +18,5 @@ jar=root/"build/branch-templates.jar"
 with zipfile.ZipFile(jar,"w",zipfile.ZIP_DEFLATED) as z:
  for p in classes.rglob("*"):
   if p.is_file(): z.write(p,p.relative_to(classes))
-with zipfile.ZipFile(dist/"branch-templates-0.1.0.zip","w",zipfile.ZIP_DEFLATED) as z: z.write(jar,"branch-templates/lib/branch-templates.jar")
-print(dist/"branch-templates-0.1.0.zip")
+with zipfile.ZipFile(dist/"branch-templates-0.1.1.zip","w",zipfile.ZIP_DEFLATED) as z: z.write(jar,"branch-templates/lib/branch-templates.jar")
+print(dist/"branch-templates-0.1.1.zip")

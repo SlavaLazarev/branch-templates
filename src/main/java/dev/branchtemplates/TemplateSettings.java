@@ -14,7 +14,7 @@ public final class TemplateSettings implements PersistentStateComponent<Template
   }
   public static final class Data {
     public boolean enabled = true;
-    public List<Rule> rules = new ArrayList<>(List.of(new Rule("master", "FIN-"), new Rule("Prod", "FIN-__-to-prod"), new Rule("preprod", "FIN-__-to-preprod")));
+    public List<Rule> rules = new ArrayList<>(List.of(new Rule("master", "FIN-"), new Rule("prod", "FIN-__-to-prod"), new Rule("preprod", "FIN-__-to-preprod")));
   }
   private Data data = new Data();
   public static TemplateSettings get() { return ApplicationManager.getApplication().getService(TemplateSettings.class); }

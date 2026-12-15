@@ -7,7 +7,7 @@ Automatically prefill Git branch names from configurable source-branch rules in 
 | Source branch | Name template |
 |---|---|
 | `master` | `FIN-` |
-| `Prod` | `FIN-__-to-prod` |
+| `prod` | `FIN-__-to-prod` |
 | `preprod` | `FIN-__-to-preprod` |
 
 Configure rules under **Settings → Tools → Branch Templates**. Select a branch in the Git branches menu and choose **New Branch from Selected**. The template is inserted into the standard dialog. The `__` marker is selected for replacement: type `1144` to get `FIN-1144-to-prod`.
@@ -26,7 +26,7 @@ Requires an installed IDE with Git and a bundled JDK containing javac.
 python3 build.py /Applications/WebStorm.app/Contents
 ```
 
-Install `dist/branch-templates-0.1.0.zip` via **Settings → Plugins → Install Plugin from Disk…**, then restart the IDE. Build runs locally without downloading an SDK.
+Install `dist/branch-templates-0.1.1.zip` via **Settings → Plugins → Install Plugin from Disk…**, then restart the IDE. Build runs locally without downloading an SDK.
 
 ## Marketplace assets
 
@@ -43,7 +43,7 @@ Description, getting started, change notes and privacy statement are in `marketp
 ## Установка
 
 1. Settings → Plugins → ⚙ → Install Plugin from Disk…
-2. Выберите `dist/branch-templates-0.1.0.zip`.
+2. Выберите `dist/branch-templates-0.1.1.zip`.
 3. Перезапустите IDE.
 4. Settings → Tools → Branch Templates.
 
@@ -52,12 +52,12 @@ Description, getting started, change notes and privacy statement are in `marketp
 | Исходная ветка | Шаблон |
 |---|---|
 | master | FIN- |
-| Prod | FIN-__-to-prod |
+| prod | FIN-__-to-prod |
 | preprod | FIN-__-to-preprod |
 
 Имена веток чувствительны к регистру. Правила можно добавлять, редактировать и удалять. Настройки общие для IDE и сохраняются между запусками. Есть общий выключатель.
 
-В шаблоне разрешён один маркер `__`: при открытии диалога он выделяется для ввода номера задачи. Без маркера курсор ставится в конец. Исходная ветка выбирается обычным действием Git → New Branch from Selected. Например, из Prod получите FIN-__-to-prod и замените __ на 1144.
+В шаблоне разрешён один маркер `__`: при открытии диалога он выделяется для ввода номера задачи. Без маркера курсор ставится в конец. Исходная ветка выбирается обычным действием Git → New Branch from Selected. Например, из prod получите FIN-__-to-prod и замените __ на 1144.
 
 Удалённая origin/master соответствует master, если origin — известный remote открытого проекта; точное правило origin/master имеет приоритет. Неизвестные ветки остаются без подстановки. Плагин не создаёт ветки самостоятельно: создание, checkout и проверку имени выполняет стандартный Git-диалог.
 
