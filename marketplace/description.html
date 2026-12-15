@@ -1,0 +1,14 @@
+<p>Automatically prefill Git branch names based on the source branch you select.</p>
+<p>Branch Templates adds configurable naming rules to the standard <b>Create Branch from…</b> dialog. Keep task prefixes and release suffixes consistent without typing them every time.</p>
+<ul>
+<li>Assign a different name template to each source branch.</li>
+<li>Use <code>__</code> as a selected placeholder for a task number or other text.</li>
+<li>Add, edit and remove rules in <b>Settings → Tools → Branch Templates</b>.</li>
+<li>Match known remote branches such as <code>origin/master</code> to a <code>master</code> rule. Exact rules take priority.</li>
+<li>Enable or disable templates with one checkbox. Settings persist across IDE restarts.</li>
+</ul>
+<p><b>Examples</b></p>
+<ul><li><code>master → FIN-</code></li><li><code>Prod → FIN-__-to-prod</code></li><li><code>preprod → FIN-__-to-preprod</code></li></ul>
+<p>With the Prod rule, replace the selected <code>__</code> with <code>1144</code> to get <code>FIN-1144-to-prod</code>.</p>
+<p>Source branch matching is case-sensitive. Unmatched branches keep the standard dialog behavior. Branch creation and checkout remain under your control.</p>
+<p>Requires the bundled Git integration. This release targets IntelliJ Platform 2026.3 (263.x); built against WebStorm 2026.3.</p>

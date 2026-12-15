@@ -1,0 +1,29 @@
+<idea-plugin url="https://github.com/SlavaLazarev/branch-templates">
+  <id>dev.branchtemplates</id><name>Branch Templates</name><version>0.1.0</version>
+  <vendor url="https://github.com/SlavaLazarev">Вячеслав Стручков</vendor>
+  <description><![CDATA[
+<p>Automatically prefill Git branch names based on the source branch you select.</p>
+<p>Branch Templates adds configurable naming rules to the standard <b>Create Branch from…</b> dialog. Keep task prefixes and release suffixes consistent without typing them every time.</p>
+<ul>
+<li>Assign a different name template to each source branch.</li>
+<li>Use <code>__</code> as a selected placeholder for a task number or other text.</li>
+<li>Add, edit and remove rules in <b>Settings → Tools → Branch Templates</b>.</li>
+<li>Match known remote branches such as <code>origin/master</code> to a <code>master</code> rule. Exact rules take priority.</li>
+<li>Enable or disable templates with one checkbox. Settings persist across IDE restarts.</li>
+</ul>
+<p><b>Examples</b></p>
+<ul><li><code>master → FIN-</code></li><li><code>Prod → FIN-__-to-prod</code></li><li><code>preprod → FIN-__-to-preprod</code></li></ul>
+<p>With the Prod rule, replace the selected <code>__</code> with <code>1144</code> to get <code>FIN-1144-to-prod</code>.</p>
+<p>Source branch matching is case-sensitive. Unmatched branches keep the standard dialog behavior. Branch creation and checkout remain under your control.</p>
+<p>Requires the bundled Git integration. This release targets IntelliJ Platform 2026.3 (263.x); built against WebStorm 2026.3.</p>
+  ]]></description>
+  <change-notes><![CDATA[<p>Initial release.</p><ul><li>Configurable source-branch-to-name rules.</li><li>Selected task number placeholder using __.</li><li>Known remote branch matching and exact-rule priority.</li><li>Persistent IDE-wide settings and enable/disable control.</li></ul>]]></change-notes>
+  <idea-version since-build="263" until-build="263.*"/>
+  <depends>com.intellij.modules.platform</depends><depends>Git4Idea</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <applicationService serviceImplementation="dev.branchtemplates.TemplateSettings"/>
+    <applicationService serviceImplementation="dev.branchtemplates.DialogIntegration"/>
+    <applicationConfigurable parentId="tools" id="dev.branchtemplates.settings" displayName="Branch Templates" instance="dev.branchtemplates.TemplateConfigurable"/>
+  </extensions>
+  <applicationListeners><listener class="dev.branchtemplates.Startup" topic="com.intellij.ide.AppLifecycleListener"/></applicationListeners>
+</idea-plugin>

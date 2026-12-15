@@ -1,0 +1,28 @@
+# Marketplace listing
+
+Name: Branch Templates
+Plugin ID: dev.branchtemplates
+Version: 0.1.0
+Vendor: Вячеслав Стручков (existing Marketplace vendor)
+License: MIT
+Source: https://github.com/SlavaLazarev/branch-templates
+Bug tracker: https://github.com/SlavaLazarev/branch-templates/issues
+Documentation: https://github.com/SlavaLazarev/branch-templates#readme
+Privacy: https://github.com/SlavaLazarev/branch-templates/blob/main/marketplace/privacy.md
+Suggested tags: Version Control, Productivity (choose available matching tags)
+Paid: No
+Advertisements: No
+
+Upload `dist/branch-templates-0.1.0.zip` as a NEW plugin, not as an update to Auto Collapse on Open.
+
+Description: copy description.html (already embedded in plugin.xml).
+Getting Started: copy getting-started.html.
+Change notes: change-notes.html (already embedded in plugin.xml).
+
+Media, upload in this order:
+1. media/01-overview.png — per-source naming rules, explanatory slide.
+2. media/02-settings.png — actual settings capture in an annotated slide.
+3. media/03-placeholder.png — replacing __, explanatory slide.
+
+Icon is embedded as META-INF/pluginIcon.svg in the plugin JAR.
+Compatibility is restricted to 263.x. Marketplace verification and moderation are pending until upload; no claim of Marketplace approval.
