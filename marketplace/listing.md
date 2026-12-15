@@ -34,3 +34,5 @@ Page: https://plugins.jetbrains.com/plugin/37380-branch-templates
 Status observed: Under review. Description, icon, all three screenshots, Getting Started, source code, documentation and issue tracker saved. Compatibility verification was queued automatically; no verdict yet.
 
 Version 0.1.1 uploaded 2026-12-15: default production source branch changed to lowercase prod. Marketplace confirmed Upload Successful. Description, Getting Started and all three replacement screenshots saved. Under review.
+
+Version 0.1.2 uploaded 2026-12-15. Update ID: 1237161. Public ProjectActivity startup replaces internal appStarted. Local JetBrains Plugin Verifier 1.411: Compatible, no internal API usage reported on WS-263.8311.213. Marketplace confirmed Upload Successful and Under review.
